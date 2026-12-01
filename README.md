@@ -1,4 +1,4 @@
-# Account Switcher for Claude Code
+# Claude Accounts with Shared Memory
 
 Switch between several Claude subscriptions in the Claude Code extension for VS Code with one click, without signing in again. Handy when you have, say, a personal Max plan and a company Team plan and want to spend the limits of the right one.
 

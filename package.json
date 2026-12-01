@@ -1,8 +1,8 @@
 {
-  "name": "account-switcher-for-claude-code",
-  "displayName": "Account Switcher for Claude Code",
+  "name": "claude-accounts-shared-memory",
+  "displayName": "Claude Accounts with Shared Memory",
   "description": "%description%",
-  "publisher": "martinszerment",
+  "publisher": "MartinSzerment",
   "author": "Martin Szerment",
   "version": "1.0.0",
   "license": "MIT",
@@ -22,7 +22,7 @@
       { "command": "claudeAccountSwitcher.add", "title": "%cmd.add%" }
     ],
     "configuration": {
-      "title": "Account Switcher for Claude Code",
+      "title": "Claude Accounts with Shared Memory",
       "properties": {
         "claudeAccountSwitcher.accounts": {
           "type": "array",

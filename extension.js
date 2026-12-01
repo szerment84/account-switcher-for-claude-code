@@ -1,4 +1,4 @@
-// Account Switcher for Claude Code
+// Claude Accounts with Shared Memory
 // Each account gets its own Claude config folder (CLAUDE_CONFIG_DIR), so each has its own login.
 // The official Claude Code extension reads that folder from the claudeCode.environmentVariables setting.
 // History, memory, skills and plugins can be shared (links to ~/.claude); settings and MCP servers
