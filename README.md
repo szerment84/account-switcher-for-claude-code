@@ -2,6 +2,8 @@
 
 Switch between several Claude subscriptions in the Claude Code extension for VS Code with one click, without signing in again. Handy when you have, say, a personal Max plan and a company Team plan and want to spend the limits of the right one.
 
+**Install:** [VS Code Marketplace](https://marketplace.visualstudio.com/items?itemName=MartinSzerment.claude-accounts-shared-memory), or search for "Claude Accounts with Shared Memory" in the Extensions view.
+
 ## How it works
 
 - A **status bar button** (bottom right) shows the active account, e.g. `Claude: Max`. Click it to pick another account or add a new one.
