@@ -1,0 +1,8 @@
+{
+  "description": "Switch between several Claude subscriptions (e.g. Max and Team) in the Claude Code extension with one click, without signing in again.",
+  "cmd.switch": "Claude: Switch Account",
+  "cmd.add": "Claude: Add Account",
+  "cfg.accounts": "Your Claude accounts. Each needs its own config folder (`CLAUDE_CONFIG_DIR`). An empty `configDir` means the default `~/.claude`. Example: `[{\"name\": \"Max\", \"configDir\": \"\"}, {\"name\": \"Team\", \"configDir\": \"~/.claude-team\"}]`",
+  "cfg.share": "Share conversation history, memory, skills and plugins between accounts (links to the folders in `~/.claude`).",
+  "cfg.sync": "When switching, copy `CLAUDE.md`, `settings.json`, `settings.local.json` and MCP servers from the account you leave to the account you switch to."
+}

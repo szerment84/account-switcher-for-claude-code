@@ -1,0 +1,8 @@
+{
+  "description": "Przełączanie między kilkoma subskrypcjami Claude (np. Max i Team) w rozszerzeniu Claude Code jednym kliknięciem, bez ponownego logowania.",
+  "cmd.switch": "Claude: Przełącz konto",
+  "cmd.add": "Claude: Dodaj konto",
+  "cfg.accounts": "Twoje konta Claude. Każde potrzebuje własnego folderu konfiguracji (`CLAUDE_CONFIG_DIR`). Pusty `configDir` oznacza domyślny `~/.claude`. Przykład: `[{\"name\": \"Max\", \"configDir\": \"\"}, {\"name\": \"Team\", \"configDir\": \"~/.claude-team\"}]`",
+  "cfg.share": "Wspólna historia rozmów, pamięć, skille i pluginy dla wszystkich kont (łącza do folderów w `~/.claude`).",
+  "cfg.sync": "Przy przełączeniu kopiuj `CLAUDE.md`, `settings.json`, `settings.local.json` i serwery MCP z konta, które opuszczasz, do konta, na które przechodzisz."
+}

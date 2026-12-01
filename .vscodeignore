@@ -1,0 +1,4 @@
+*.vsix
+icon.py
+.git/**
+.gitignore

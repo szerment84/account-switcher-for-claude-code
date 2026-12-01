@@ -1,0 +1,56 @@
+{
+  "name": "account-switcher-for-claude-code",
+  "displayName": "Account Switcher for Claude Code",
+  "description": "%description%",
+  "publisher": "martinszerment",
+  "author": "Martin Szerment",
+  "version": "1.0.0",
+  "license": "MIT",
+  "icon": "icon.png",
+  "repository": { "type": "git", "url": "https://github.com/szerment84/account-switcher-for-claude-code" },
+  "bugs": { "url": "https://github.com/szerment84/account-switcher-for-claude-code/issues" },
+  "engines": { "vscode": "^1.90.0" },
+  "categories": ["Other"],
+  "keywords": ["claude", "claude code", "anthropic", "account", "switch", "multiple accounts", "profile"],
+  "galleryBanner": { "color": "#0d0d10", "theme": "dark" },
+  "main": "./extension.js",
+  "l10n": "./l10n",
+  "activationEvents": ["onStartupFinished"],
+  "contributes": {
+    "commands": [
+      { "command": "claudeAccountSwitcher.switch", "title": "%cmd.switch%" },
+      { "command": "claudeAccountSwitcher.add", "title": "%cmd.add%" }
+    ],
+    "configuration": {
+      "title": "Account Switcher for Claude Code",
+      "properties": {
+        "claudeAccountSwitcher.accounts": {
+          "type": "array",
+          "scope": "application",
+          "default": [],
+          "markdownDescription": "%cfg.accounts%",
+          "items": {
+            "type": "object",
+            "required": ["name", "configDir"],
+            "properties": {
+              "name": { "type": "string" },
+              "configDir": { "type": "string" }
+            }
+          }
+        },
+        "claudeAccountSwitcher.shareHistoryAndMemory": {
+          "type": "boolean",
+          "scope": "application",
+          "default": true,
+          "markdownDescription": "%cfg.share%"
+        },
+        "claudeAccountSwitcher.syncSettings": {
+          "type": "boolean",
+          "scope": "application",
+          "default": true,
+          "markdownDescription": "%cfg.sync%"
+        }
+      }
+    }
+  }
+}

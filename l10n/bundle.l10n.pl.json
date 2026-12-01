@@ -1,0 +1,17 @@
+{
+  "Default": "Domyślne",
+  "{0} is a regular folder, not a link to {1}, so it is not shared.": "{0} jest zwykłym folderem, nie łączem do {1}, więc nie jest wspólny.",
+  "Claude: switched to {0}.": "Claude: przełączono na {0}.",
+  "Sign in once in the Claude panel.": "Zaloguj się raz w panelu Claude.",
+  "Reload the window so open sessions use this account?": "Przeładować okno, żeby otwarte sesje przeszły na to konto?",
+  "Reload now": "Przeładuj teraz",
+  "Later": "Później",
+  "Account name (e.g. Work, Team, Personal)": "Nazwa konta (np. Praca, Team, Prywatne)",
+  "Config folder for this account": "Folder konfiguracji tego konta",
+  "Not signed in": "Niezalogowane",
+  "Click to switch account": "Kliknij, żeby przełączyć konto",
+  "not signed in": "niezalogowane",
+  "you will sign in once after switching": "zalogujesz się raz po przełączeniu",
+  "Add account…": "Dodaj konto…",
+  "Claude account for VS Code": "Konto Claude dla VS Code"
+}
